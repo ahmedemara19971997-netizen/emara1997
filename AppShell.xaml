@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Shell
+    x:Class="SecurityArchive.AppShell"
+        xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:sf="clr-namespace:Syncfusion.Maui.Toolkit.SegmentedControl;assembly=Syncfusion.Maui.Toolkit"
+    xmlns:pages="clr-namespace:SecurityArchive.Pages"
+       Shell.FlyoutBehavior="Disabled"
+    Shell.NavBarIsVisible="False"
+    BackgroundColor="#0A111F">
+
+    <ShellContent
+        Title="تسجيل الدخول"
+        ContentTemplate="{DataTemplate pages:MainPage}"
+        Route="main" />
+
+    <ShellContent
+        x:Name="OfficersMenuItem"
+        Title="إدارة بيانات الضباط"
+        ContentTemplate="{DataTemplate pages:ManageOfficersPage}"
+        Route="ManageOfficersPage" />
+
+    <ShellContent
+        Title="الأرشيف الإلكتروني"
+        ContentTemplate="{DataTemplate pages:ArchivePage}"
+        Route="ArchivePage" />
+
+    <ShellContent
+        Title="الملف الشخصي"
+        ContentTemplate="{DataTemplate pages:ProfilePage}"
+        Route="ProfilePage" />
+    <ShellContent Title="التقارير" ContentTemplate="{DataTemplate pages:ReportsPage}" Route="ReportsPage" />
+
+
+</Shell>
